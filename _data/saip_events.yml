@@ -481,14 +481,25 @@
 
 - title: "Mental uppgradering med Emma Frans"
   start: 2026-12-11
-  time: "11:45–13:30"
+  time: "11:30–13:15"
   place: Östersund
   venue: "W Arena, Prästgatan 39"
   organiser: "Bron Innovation"
   url: https://www.broninnovation.se/eventkalender/mental-uppgradering-med-frans-11dec
   category: ai
   cost: Gratis
-  note: "Spanarlunch om hur vi fortsätter tänka själva när AI tar över fler uppgifter."
+  note: "Spanarlunch om hur vi fortsätter tänka själva när AI tar över fler uppgifter. Fullbokad, reservlista finns."
+
+- title: "Julspanarfrukost: AI och data i småföretag"
+  start: 2026-12-18
+  time: "07:45–09:00"
+  place: Östersund
+  venue: "Bron, Samuel Permans gata 7"
+  organiser: "Bron Innovation"
+  url: https://www.broninnovation.se/eventkalender/gor-affar-ur-foretagets-data-18dec
+  category: ai
+  cost: Gratis
+  note: "Cecilia Fendin från Aidare om hur AI-verktyg kan hjälpa företaget att använda sin egen data."
 
 - title: "AI för småföretagare – från admin till affär"
   start: 2027-01-14
@@ -510,3 +521,12 @@
   category: ai
   cost: Gratis
   deadline: 2026-11-30
+
+- title: "Workshop: Samverkan mellan näringsliv och regioner kring AI i vården"
+  start: 2026-12-16
+  time: "10:00–12:00"
+  place: Online
+  organiser: "AI Sweden, Innovation Skåne och Region Västmanland"
+  url: https://www.ai.se/sv/event/workshop-samverkan-mellan-naringsliv-och-regioner-kring-ai-i-varden
+  category: ai
+  note: "För företag som vill utveckla AI-lösningar för vården tillsammans med regionerna."
